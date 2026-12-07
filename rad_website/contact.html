@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact & Donate - RAD</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Page Header -->
+    <section class="page-header" style="background-image: linear-gradient(rgba(0, 86, 179, 0.85), rgba(0, 86, 179, 0.85)), url('images/school/school1.jpeg');">
+        <div class="container"><h1>Contact Us & Donate</h1></div>
+    </section>
+
+    <!-- Contact Info & Map -->
+    <section class="section container">
+        <div class="info-section">
+            <div class="info-text">
+                <h3>Get in Touch</h3>
+                <p><strong>Location:</strong><br>Ndejje Lufuka, alongside Entebbe Road,<br>Wakiso District, Kampala Uganda</p>
+                <p><strong>Contact:</strong><br>+256 762 883 252</p>
+                <p><strong>Email:</strong><br>halamarad964@gmail.com</p>
+                <p><strong>Address:</strong><br>Namasuba near St Appolo</p>
+            </div>
+            <div class="info-image">
+                <img src="images/team/team5.jpeg" alt="RAD Team">
+            </div>
+        </div>
+
+        <!-- NEW: Google Map -->
+        <div class="info-section" style="margin-top: 40px;">
+            <div style="width: 100%; border-radius: 12px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                <h3 style="text-align: center; color: #0056b3; margin-bottom: 20px;">Find Us Here</h3>
+                <!-- Google Maps Embed -->
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.759775673106!2d32.48037731525782!3d0.28010199999999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dba9f88b4f8cd%3A0x6b94d34b559a1a9!2sNamasuba%2C%20Kampala!5e0!3m2!1sen!2sug!4v1688218923456!5m2!1sen!2sug" 
+                    width="100%" 
+                    height="400" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Form -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2>Make a Donation Pledge</h2>
+            <form action="https://formsubmit.co/halamarad964@gmail.com" method="POST" style="max-width: 700px; margin: 0 auto; background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.08);">
+                
+                <!-- FormSubmit configuration -->
+                <input type="hidden" name="_subject" value="New Donation Pledge - RAD Website">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_captcha" value="false">
+                <!-- REMEMBER TO CHANGE THIS URL TO YOUR REAL NETLIFY URL -->
+                <input type="hidden" name="_next" value="https://YOUR-NETLIFY-SITE.netlify.app/success.html">
+
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" name="Donor Name" required placeholder="Your Full Name">
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" name="Email" required placeholder="you@example.com">
+                </div>
+                <div class="form-group">
+                    <label>Donation Amount</label>
+                    <input type="text" name="Amount" required placeholder="e.g., 50,000 UGX">
+                </div>
+                <button type="submit" class="btn btn-blue" style="width: 100%;">Submit Pledge</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Load Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

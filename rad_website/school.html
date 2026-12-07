@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Halama RAD School</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Page Header -->
+    <section class="page-header"
+        style="background-image: linear-gradient(rgba(0, 86, 179, 0.85), rgba(0, 86, 179, 0.85)), url('images/team/team3.jpeg');">
+        <div class="container">
+            <img src="images/logo/logo school.jpeg" alt="Halama Logo" class="school-hero-logo"
+                style="animation: fadeInUp 1s ease-out forwards;">
+            <h1 style="animation: fadeInUp 1s ease-out 0.3s forwards; opacity: 0;">Halama RAD Junior & Primary School
+            </h1>
+            <p style="animation: fadeInUp 1s ease-out 0.6s forwards; opacity: 0;">"Education for a Purpose"</p>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="section container">
+        <div class="info-section reveal">
+            <div class="info-text">
+                <h3>The Birth of Halama RAD School</h3>
+                <p>On <strong>February 6th, 2023</strong>, RAD expanded its efforts to implement a nursery and primary
+                    school for orphans, street children, and vulnerable children. Currently, the entire school has a
+                    population of <strong>206 learners</strong> including those of the host community.</p>
+                <p>We decided to prioritize education above all else, rather than leaving them idle at home. The word
+                    <strong>'Halama' means 'signs' in Swahili</strong>, symbolizing our hope to give the children signs
+                    of a better and brighter future.</p>
+                <p>Community members and well-wishers stepped in to foster the children. Despite the hardships of high
+                    rent and small spaces, our priority is that the children are safe, traceable, and cared for in small
+                    but meaningful ways.</p>
+            </div>
+            <div class="info-image image-hover-zoom">
+                <img src="images/school/school1.jpeg" alt="Classroom">
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Levels Section -->
+    <section class="section bg-light">
+        <div class="container reveal">
+            <h2>Our Academic Levels</h2>
+            <div class="card-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+
+                <div class="academic-card">
+                    <h3>Kindergarten & Nursery</h3>
+                    <p style="color: #555;">We run <strong>3 Kindergarten classes</strong>. This is where our youngest
+                        learners begin their educational journey in a safe, nurturing, and play-based environment for
+                        children aged 3 to 6 years old.</p>
+                </div>
+
+                <div class="academic-card">
+                    <h3>Primary Section</h3>
+                    <p style="color: #555;">We currently run <strong>4 Primary classes (Primary 1 to Primary
+                            4)</strong>. Here, students transition to a structured curriculum including Mathematics,
+                        English, Science, and Social Studies.</p>
+                </div>
+
+                <div class="academic-card" style="border-top-color: #dc3545;">
+                    <h3>The Urgent Gap</h3>
+                    <p style="color: #555;">We still lack <strong>3 additional classrooms</strong> to complete the full
+                        primary section (P5, P6, P7). Our children, some of whom are about to complete Primary Four,
+                        have no classes to progress into.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Challenges & Needs Section -->
+    <section class="section container">
+        <div class="info-section reveal" style="flex-direction: row-reverse;">
+            <div class="info-text">
+                <h3>Our Urgent Challenges</h3>
+                <p>Without support, the education journey of our children risks being cut short. The school faces
+                    significant challenges:</p>
+                <ul class="challenge-list">
+                    <li><strong>Facilities:</strong> We lack three additional classrooms to complete the primary
+                        section.</li>
+                    <li><strong>Scholastic Materials:</strong> Many children use only two or three books for five or
+                        more subjects.</li>
+                    <li><strong>Teacher Shortage:</strong> We struggle to recruit and retain qualified teachers due to
+                        limited funds.</li>
+                    <li><strong>Nutrition:</strong> Consistent feeding for 206 children remains a big challenge.</li>
+                    <li><strong>High Rent:</strong> High rental costs threaten the closure of the school.</li>
+                </ul>
+                <a href="contact.html" class="btn btn-blue">Sponsor a Child's Education</a>
+            </div>
+            <div class="info-image image-hover-zoom">
+                <img src="images/team/team3.jpeg" alt="Feeding Program">
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="section bg-light" id="register">
+        <div class="container reveal">
+            <h2>Register a New Student</h2>
+            <form action="https://formsubmit.co/halamarad964@gmail.com" method="POST"
+                style="max-width: 700px; margin: 0 auto; background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.08);">
+
+                <!-- FormSubmit Config -->
+                <input type="hidden" name="_subject" value="New Student Registration">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_captcha" value="false">
+                <!-- REMEMBER TO CHANGE THIS URL -->
+                <input type="hidden" name="_next" value="https://YOUR-NETLIFY-SITE.netlify.app/school_success.html">
+
+                <div class="form-group">
+                    <label>Student's Full Name</label>
+                    <input type="text" name="Student Name" required placeholder="Enter child's full name">
+                </div>
+                <div class="form-group">
+                    <label>Grade Applying For</label>
+                    <select name="Grade" required>
+                        <option value="">-- Select Grade --</option>
+                        <option value="Nursery 1">Nursery 1</option>
+                        <option value="Nursery 2">Nursery 2</option>
+                        <option value="Kindergarten">Kindergarten</option>
+                        <option value="Primary 1">Primary 1</option>
+                        <option value="Primary 2">Primary 2</option>
+                        <option value="Primary 3">Primary 3</option>
+                        <option value="Primary 4">Primary 4</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Parent / Guardian Name</label>
+                    <input type="text" name="Parent Name" required placeholder="Enter parent or guardian name">
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" name="Phone" required placeholder="+256 XXX XXX XXX">
+                </div>
+                <div class="form-group">
+                    <label>Home Address / Village (Optional)</label>
+                    <input type="text" name="Address" placeholder="Where do you currently live?">
+                </div>
+                <button type="submit" class="btn btn-blue" style="width: 100%;">Submit Registration</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Load Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
